@@ -217,7 +217,7 @@ For the name `Bob`, the output will be:
 
 `Person(Bob)`
 
-This flag by default is false and `toString` will fallback to the default implementation:
+By default, `stringify` uses `EquatableConfig.stringify`, which is true in debug mode and false in release mode. When the effective value is false, `toString` falls back to the default implementation:
 
 `Instance of Person`
 
